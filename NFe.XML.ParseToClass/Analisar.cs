@@ -179,6 +179,7 @@ namespace NFeXML.ParseToClass
                     TipoOperacao = $"{(int)dados.tpOp}",
                     CodigoCor = dados.cCor,
                     DescricaoCor = dados.xCor,
+                    CodigoCorDenatran = dados.cCorDENATRAN,
                     TipoRestricao = $"{(int)dados.tpRest}",
                 };
 
